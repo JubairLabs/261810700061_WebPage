@@ -1,0 +1,107 @@
+/* Base typography and page layout */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  color: #222222;
+  background-color: #f4f6f9;
+}
+
+/* Main content container (uses % unit) */
+main {
+  width: 80%;
+  margin: 20px auto;
+}
+
+/* Header with ID selector and hex colour */
+#main-header {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+#main-header p {
+  margin: 8px 0 0;
+}
+
+/* Headings (rem unit, rgb(), and hsl()) */
+h1 {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+h2 {
+  text-align: center;
+  text-decoration: underline;
+  color: rgb(30, 58, 138);
+  margin-top: 32px;
+}
+
+h3 {
+  color: hsl(200, 80%, 30%);
+  margin-top: 0;
+}
+
+/* Event cards with class selector and box model properties */
+.event-card {
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px;
+  background-color: #ffffff;
+}
+
+.event-card p {
+  margin-bottom: 0;
+}
+
+/* Action buttons (uses em unit for padding) */
+#actions {
+  text-align: center;
+  margin: 24px 0;
+}
+
+.action-btn {
+  padding: 0.7em 1.4em;
+  margin: 0 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background-color: #0f766e;
+}
+
+/* Contact list without bullets and with left border */
+.contact-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.contact-list li {
+  border-left: 4px solid #1e3a8a;
+  padding: 6px 0 6px 12px;
+  margin-bottom: 10px;
+  background-color: #ffffff;
+}
+
+/* Spacing for Font Awesome icons */
+.action-btn i,
+.contact-list i {
+  margin-right: 8px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 16px;
+  margin-top: 32px;
+  background-color: #e2e8f0;
+}
