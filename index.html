@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeQuest | Sample Event Page</title>
+
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS for footer font size -->
+  <style>
+    footer {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header id="main-header">
+    <h1>CodeQuest</h1>
+    <p>A sample coding event for curious minds</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About the Event</h2>
+      <p>
+        CodeQuest runs from <strong>Day 1<sup>st</sup> to Day 3<sup>rd</sup></strong>.
+        This sample event is open to <em>every</em> learner.
+        Our motto is <i>विद्या ददाति विनयम्</i> (Knowledge gives humility).
+        <em>This is a practice page and is <strong>not linked to any real event</strong></em>.
+      </p>
+    </section>
+
+    <section id="events">
+      <h2>Events</h2>
+
+      <div class="event-card">
+        <h3 style="color: #d9480f;">CodeSprint</h3>
+        <p>Solve timed coding challenges across logic and algorithms. Team size: <b>2 members</b>.</p>
+      </div>
+
+      <div class="event-card">
+        <h3>H<sub>2</sub>O Rocket Launch</h3>
+        <p>Design and launch a water-powered bottle rocket using H<sub>2</sub>O pressure. Team size: <b>3 members</b>.</p>
+      </div>
+
+      <div class="event-card">
+        <h3>Math Mania</h3>
+        <p>Tackle fast puzzles from number theory to a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>. Team size: <b>2 members</b>.</p>
+      </div>
+    </section>
+
+    <section id="actions">
+      <button type="button" class="action-btn">
+        <i class="fa-solid fa-compass"></i> Explore Events
+      </button>
+      <button type="button" class="action-btn">
+        <i class="fa-solid fa-list-check"></i> View Rounds
+      </button>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-envelope"></i> jubairlaskar2835@gmail.com</li>
+        <li><i class="fa-solid fa-phone"></i> 7099636895</li>
+        <li><i class="fa-solid fa-location-dot"></i> Quad AI, Bangalore Campus</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; CodeQuest — practice page by Jubair Ahmed Laskar.</p>
+  </footer>
+</body>
+</html>
+<!-- The inline style on the CodeSprint <h3> overrides the external stylesheet's h3 rule because inline styles have higher specificity than element selectors in the CSS cascade. -->
